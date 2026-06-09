@@ -1,0 +1,23 @@
+{
+  "px to mm ratio": 22.453102954199224,
+  "px to mm err": 0.26108950214446863,
+  "side pixel adjustment": 0,
+  "radial pixel adjustment": 0,
+  "expected short side": 47.64,
+  "expected long side": 48.14,
+  "sides err": 0.1,
+  "thickness expected": 4,
+  "thickness error": 0.5,
+  "off center allowed": 10,
+  "expected radius": 6.35,
+  "expected depth": 0.08,
+  "radial error": 5,
+  "drill radius": 11.56,
+  "remaining tile thickness": 2.13,
+  "sheet thickness": 6,
+  "global factor": 0.988, 
+  "molded factor": 0.991,
+  "caliper dimensions path": "/home/lfhcal24/package/Caliper 2.csv", 
+  "previews": 0, 
+  "home path": "/home/lfhcal24/package/"
+}
